@@ -3,23 +3,24 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>⚔️ FantaScozia 2026 ⚔️</title>
-    <!-- Google Fonts per un tocco epico/trash -->
+    <title>🔮 FantaBarozzi 2027 ✨</title>
+    <!-- Google Fonts per un tocco epico/esoterico-trash -->
     <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
     <style>
         :root {
-            --primary: #ff0055;
-            --secondary: #00ffcc;
-            --scotland-blue: #0065bf;
-            --dark-bg: #1a0d2e;
+            --primary: #ff007f;
+            --secondary: #00f0ff;
+            --mystic-purple: #6a0dad;
+            --dark-bg: #120624;
         }
 
         body {
             font-family: 'Space Grotesk', sans-serif;
             background-color: var(--dark-bg);
+            /* Sfondo Esoterico/Trash 2027: Cielo stellato e nebulosa */
             background-image: 
-                linear-gradient(rgba(26, 13, 46, 0.85), rgba(26, 13, 46, 0.95)),
-                url('https://images.unsplash.com/photo-1564507592333-c60657eea523?auto=format&fit=crop&w=1200&q=80');
+                linear-gradient(rgba(18, 6, 36, 0.85), rgba(18, 6, 36, 0.95)),
+                url('https://images.unsplash.com/photo-1534447677768-be436bb09401?auto=format&fit=crop&w=1200&q=80');
             background-size: cover;
             background-position: center;
             background-attachment: fixed;
@@ -33,7 +34,7 @@
             margin: 0 auto;
         }
 
-        /* Header Scoppiettante BEN CENTRATO E REATTIVO PER TELEFONI */
+        /* Header Scoppiettante BEN CENTRATO E REATTIVO */
         header {
             display: flex;
             flex-direction: column;
@@ -41,10 +42,10 @@
             align-items: center;
             text-align: center;
             padding: 20px 10px;
-            background: linear-gradient(45deg, var(--scotland-blue), var(--primary));
+            background: linear-gradient(45deg, var(--mystic-purple), var(--primary));
             border: 4px solid var(--secondary);
             border-radius: 20px;
-            box-shadow: 0 0 25px rgba(255, 0, 85, 0.6);
+            box-shadow: 0 0 25px rgba(255, 0, 127, 0.6);
             margin-bottom: 25px;
             position: relative;
             overflow: hidden;
@@ -53,14 +54,13 @@
         }
 
         @keyframes pulse {
-            0% { transform: scale(1); box-shadow: 0 0 20px rgba(0, 255, 204, 0.5); }
-            100% { transform: scale(1.02); box-shadow: 0 0 30px rgba(255, 0, 85, 0.8); }
+            0% { transform: scale(1); box-shadow: 0 0 20px rgba(0, 240, 255, 0.5); }
+            100% { transform: scale(1.015); box-shadow: 0 0 30px rgba(255, 0, 127, 0.8); }
         }
 
         header h1 {
             font-family: 'Cinzel Decorative', serif;
-            /* Dimensione dinamica: si rimpicciolisce automaticamente sui telefoni */
-            font-size: clamp(1.6rem, 6vw, 2.8rem);
+            font-size: clamp(1.5rem, 6vw, 2.7rem);
             margin: 0;
             color: #fff;
             text-shadow: 2px 2px 0px #000, 0 0 10px var(--secondary);
@@ -70,7 +70,7 @@
         }
 
         header p {
-            font-size: clamp(0.9rem, 3.5vw, 1.2rem);
+            font-size: clamp(0.85rem, 3.5vw, 1.15rem);
             color: var(--secondary);
             text-shadow: 1px 1px 2px #000;
             margin: 10px 0 0 0;
@@ -78,10 +78,10 @@
             width: 100%;
         }
 
-        /* Sezioni stile fortezza */
+        /* Sezioni stile Oracolo */
         .card {
-            background: rgba(20, 10, 35, 0.85);
-            border: 3px solid var(--scotland-blue);
+            background: rgba(24, 10, 44, 0.88);
+            border: 3px solid var(--mystic-purple);
             border-radius: 15px;
             padding: 15px;
             margin-bottom: 25px;
@@ -101,12 +101,12 @@
             gap: 10px;
         }
 
-        /* Leaderboard compatta per non andare mai a capo */
+        /* Leaderboard compatta */
         .leaderboard-rank {
             display: flex;
             align-items: center;
             justify-content: space-between;
-            background: linear-gradient(90deg, rgba(0,101,191,0.3), rgba(255,0,85,0.3));
+            background: linear-gradient(90deg, rgba(106,13,173,0.4), rgba(255,0,127,0.3));
             padding: 12px 8px;
             margin: 10px 0;
             border-radius: 10px;
@@ -119,7 +119,7 @@
 
         .leaderboard-rank:hover {
             transform: translateX(5px) scale(1.01);
-            background: linear-gradient(90deg, var(--scotland-blue), var(--primary));
+            background: linear-gradient(90deg, var(--mystic-purple), var(--primary));
         }
 
         .leaderboard-name-zone {
@@ -141,8 +141,8 @@
             font-family: 'Space Grotesk', sans-serif;
             padding: 12px;
             border-radius: 8px;
-            border: 2px solid var(--scotland-blue);
-            background: #110724;
+            border: 2px solid var(--mystic-purple);
+            background: #0d041a;
             color: white;
             font-size: 1rem;
             margin: 5px 0;
@@ -223,7 +223,7 @@
             gap: 10px;
         }
 
-        /* Badge rimpicciolito anti-capo */
+        /* Badge compatti */
         .badge {
             background: gold;
             color: black;
@@ -256,71 +256,73 @@
 
     <div class="container">
         <header>
-            <h1>GK 🏰 FantaScozia 2026 🏰</h1>
-            <p>🎺 Il torneo scozzese più trash della storia 🎺</p>
+            <h1>🔮 FantaBarozzi 2027 ✨</h1>
+            <p>🥂 Le profezie più trash sul 2027 🥂</p>
         </header>
 
         <!-- 1. CLASSIFICA LIVE -->
         <div class="card">
-            <h2>📊 Classifica Reale</h2>
+            <h2>👑 Classifica 2027</h2>
             <div id="leaderboard">
                 <!-- Generata via JS -->
             </div>
         </div>
 
-        <!-- 2. GESTIONE PREVISIONI -->
+        <!-- 2. SCOMMESSE SUL 2027 -->
         <div class="card">
-            <h2>🔮 Libro delle Profezie <span class="trash-icon">🦄</span></h2>
-            <p style="font-size: 0.85rem; color: #aaa;">Massimo 3 previsioni a testa. Niente moltiplicatori, 1 punto assegnato è 1 punto reale!</p>
+            <h2>🎱 Scommesse sul 2027 <span class="trash-icon">🦄</span></h2>
+            <p style="font-size: 0.85rem; color: #ccc;">Cosa succederà nel 2027? Max 3 scommesse a testa. 1 punto assegnato = 1 punto reale!</p>
             <div class="grid-3">
                 <div>
-                    <label>Chi vaticina?</label>
+                    <label>Chi scommette?</label>
                     <select id="prediction-user" style="width: 100%;">
+                        <option value="Luci">Luci</option>
+                        <option value="Marci">Marci</option>
+                        <option value="Marghe">Marghe</option>
                         <option value="Sara">Sara</option>
-                        <option value="Irene">Irene</option>
-                        <option value="Luca">Luca</option>
                     </select>
                 </div>
                 <div>
-                    <label>La Profezia</label>
-                    <input type="text" id="prediction-text" placeholder="Es: Luca si perde" style="width: 100%;">
+                    <label>Cosa succederà nel 2027?</label>
+                    <input type="text" id="prediction-text" placeholder="Es: Marghe cambia taglio di capelli" style="width: 100%;">
                 </div>
                 <div>
                     <label>&nbsp;</label>
-                    <button onclick="addPrediction()" style="width: 100%; margin-top: 5px;">Sancisci 📜</button>
+                    <button onclick="addPrediction()" style="width: 100%; margin-top: 5px;">Scommetti 📜</button>
                 </div>
             </div>
-            <h3>Previsioni Attive</h3>
+            <h3>Scommesse in Corso</h3>
             <ul id="predictions-list"></ul>
         </div>
 
-        <!-- 3. CREAZIONE EVENTI DI GIOCO -->
+        <!-- 3. EVENTI E BONUS/MALUS LIVE -->
         <div class="card">
-            <h2>⚡ Assegna Punti (Eventi sul Campo)</h2>
+            <h2>⚡ Eventi & Disastri 2027</h2>
             <div class="grid-3">
                 <div>
-                    <label>Vittima/Eroe:</label>
+                    <label>Protagonista:</label>
                     <select id="event-user" style="width: 100%;">
+                        <option value="Luci">Luci</option>
+                        <option value="Marci">Marci</option>
+                        <option value="Marghe">Marghe</option>
                         <option value="Sara">Sara</option>
-                        <option value="Irene">Irene</option>
-                        <option value="Luca">Luca</option>
                     </select>
                 </div>
                 <div>
-                    <label>Cosa è successo di trash?</label>
-                    <input type="text" id="event-text" placeholder="Es: Beve whisky da una cornamusa" style="width: 100%;">
+                    <label>Cosa è successo nel 2027?</label>
+                    <input type="text" id="event-text" placeholder="Es: Luci arriva in ritardo di 40 min" style="width: 100%;">
                 </div>
                 <div>
                     <label>Punti (+ o -)</label>
                     <input type="number" id="event-points" value="10" style="width: 100%;">
                 </div>
             </div>
-            <button onclick="addEvent()" style="width: 100%; margin-top: 15px;">Scatena Evento 🔥</button>
+            <button onclick="addEvent()" style="width: 100%; margin-top: 15px;">Registra Evento 🔥</button>
         </div>
 
-        <!-- 4. LOG CRONOLOGICO CON CONTROLLO STATO -->
+        <!-- 4. LOG CRONOLOGICO -->
         <div class="card">
-            <h2>📜 Registro delle Gesta Scozzesi</h2>
+            <h2>📜 Annali del Barozzi 2027</h2>
             <ul id="events-log"></ul>
         </div>
     </div>
@@ -342,17 +344,17 @@
         firebase.initializeApp(firebaseConfig);
         const db = firebase.database();
 
-        // Stato Locale
-        let players = { Sara: 0, Irene: 0, Luca: 0 };
+        // Stato Locale con le 4 protagoniste
+        let players = { Luci: 0, Marci: 0, Marghe: 0, Sara: 0 };
 
-        // --- CARICAMENTO E AGGIORNAMENTO LIVE ---
-        db.ref('/').on('value', (snapshot) => {
+        // --- CARICAMENTO E AGGIORNAMENTO LIVE (Su nodo dedicato fantabarozzi_2027) ---
+        db.ref('fantabarozzi_2027').on('value', (snapshot) => {
             const data = snapshot.val() || {};
             const predictions = data.predictions || {};
             const events = data.events || {};
 
             // Reset punteggi
-            players = { Sara: 0, Irene: 0, Luca: 0 };
+            players = { Luci: 0, Marci: 0, Marghe: 0, Sara: 0 };
 
             // 1. Calcola i punti dagli eventi reali SOLO SE compiuti
             Object.values(events).forEach(evt => {
@@ -361,7 +363,7 @@
                 }
             });
 
-            // 2. Calcola le previsioni SOLO SE compiute
+            // 2. Calcola le scommesse 2027 SOLO SE avverate
             Object.values(predictions).forEach(pred => {
                 if (pred.status === 'success' && players[pred.user] !== undefined) {
                     players[pred.user] += parseInt(pred.points || 0);
@@ -384,13 +386,13 @@
 
             container.innerHTML = sorted.map((p, index) => {
                 let badge = '';
-                if (index === 0) badge = '<span class="badge">👑 Re del Castello</span>';
-                if (index === 2) badge = '<span class="badge" style="background:#ff3333;color:white;">💩 Sottoposto</span>';
+                if (index === 0) badge = '<span class="badge">👑 Regina 2027</span>';
+                if (index === sorted.length - 1) badge = '<span class="badge" style="background:#ff3333;color:white;">💩 Mai na gioia</span>';
                 
                 return `
                     <div class="leaderboard-rank">
                         <div class="leaderboard-name-zone">
-                            <span>#${index + 1} 🛡️ ${p.name}</span> 
+                            <span>#${index + 1} ✨ ${p.name}</span> 
                             ${badge}
                         </div>
                         <div class="leaderboard-score-zone">
@@ -413,15 +415,15 @@
                 if (!p.status) {
                     statusButtons = `
                         <div style="white-space: nowrap;">
-                            <button class="btn-action" onclick="resolvePrediction('${id}', 'success')" style="background:#00ffcc;color:#000;">Avverata ✅</button>
-                            <button class="btn-action" onclick="resolvePrediction('${id}', 'failed')" style="background:#ff0055;">Toppata ❌</button>
+                            <button class="btn-action" onclick="resolvePrediction('${id}', 'success')" style="background:#00f0ff;color:#000;">Avverata ✅</button>
+                            <button class="btn-action" onclick="resolvePrediction('${id}', 'failed')" style="background:#ff007f;">Toppata ❌</button>
                             <button class="btn-delete" onclick="deletePrediction('${id}')">🗑️</button>
                         </div>
                     `;
                 } else {
                     statusButtons = `
                         <div style="white-space: nowrap;">
-                            <span>${p.status === 'success' ? '🟢 Avverata!' : '🔴 Fallita'}</span>
+                            <span>${p.status === 'success' ? '🟢 Avverata!' : '🔴 Toppata'}</span>
                             <button class="btn-delete" onclick="deletePrediction('${id}')" style="margin-left:10px;">🗑️</button>
                         </div>
                     `;
@@ -447,8 +449,8 @@
                 if (!e.status) {
                     statusButtons = `
                         <div style="white-space: nowrap;">
-                            <button class="btn-action" onclick="resolveEvent('${id}', 'success')" style="background:#00ffcc;color:#000;">Compiuto ✅</button>
-                            <button class="btn-action" onclick="resolveEvent('${id}', 'failed')" style="background:#ff0055;">Fallito ❌</button>
+                            <button class="btn-action" onclick="resolveEvent('${id}', 'success')" style="background:#00f0ff;color:#000;">Compiuto ✅</button>
+                            <button class="btn-action" onclick="resolveEvent('${id}', 'failed')" style="background:#ff007f;">Fallito ❌</button>
                             <button class="btn-delete" onclick="deleteEvent('${id}')">🗑️</button>
                         </div>
                     `;
@@ -474,21 +476,21 @@
             const user = document.getElementById('prediction-user').value;
             const text = document.getElementById('prediction-text').value.trim();
             
-            if(!text) return alert("Inserisci una profezia degna di Merlino!");
+            if(!text) return alert("Scrivi cosa succederà nel 2027!");
 
-            db.ref('predictions').once('value', (snap) => {
+            db.ref('fantabarozzi_2027/predictions').once('value', (snap) => {
                 const all = snap.val() || {};
                 const userCount = Object.values(all).filter(p => p.user === user).length;
 
                 if(userCount >= 3) {
-                    alert(`Ferma! ${user} ha già predetto il futuro 3 volte!`);
+                    alert(`Alt! ${user} ha già fatto le sue 3 scommesse sul 2027!`);
                     return;
                 }
 
-                const points = prompt("Quanti punti vale questa profezia se si avvera?", "15");
+                const points = prompt("Quanti punti vale questa scommessa se si avvera nel 2027?", "15");
                 if(!points || isNaN(points)) return;
 
-                db.ref('predictions').push({
+                db.ref('fantabarozzi_2027/predictions').push({
                     user: user,
                     text: text,
                     points: parseInt(points),
@@ -500,12 +502,12 @@
         }
 
         function resolvePrediction(id, status) {
-            db.ref(`predictions/${id}`).update({ status: status });
+            db.ref(`fantabarozzi_2027/predictions/${id}`).update({ status: status });
         }
 
         function deletePrediction(id) {
-            if(confirm("Eliminare questa profezia dagli annali?")) {
-                db.ref(`predictions/${id}`).remove();
+            if(confirm("Eliminare questa scommessa dagli annali?")) {
+                db.ref(`fantabarozzi_2027/predictions/${id}`).remove();
             }
         }
 
@@ -516,7 +518,7 @@
 
             if(!text || !points) return alert("Riempi tutti i campi!");
 
-            db.ref('events').push({
+            db.ref('fantabarozzi_2027/events').push({
                 user: user,
                 text: text,
                 points: parseInt(points),
@@ -526,14 +528,13 @@
             document.getElementById('event-text').value = "";
         }
 
-        // Corretto per calcolare in tempo reale
         function resolveEvent(id, status) {
-            db.ref(`events/${id}`).update({ status: status });
+            db.ref(`fantabarozzi_2027/events/${id}`).update({ status: status });
         }
 
         function deleteEvent(id) {
             if(confirm("Cancellare questo evento del tutto?")) {
-                db.ref(`events/${id}`).remove();
+                db.ref(`fantabarozzi_2027/events/${id}`).remove();
             }
         }
     </script>
