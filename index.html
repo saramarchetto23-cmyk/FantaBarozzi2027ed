@@ -4,7 +4,6 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>🔮 FantaBarozzi 2027 ✨</title>
-    <!-- Google Fonts per un tocco epico/esoterico-trash -->
     <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
     <style>
         :root {
@@ -12,12 +11,12 @@
             --secondary: #00f0ff;
             --mystic-purple: #6a0dad;
             --dark-bg: #120624;
+            --gold: #ffd700;
         }
 
         body {
             font-family: 'Space Grotesk', sans-serif;
             background-color: var(--dark-bg);
-            /* Sfondo Esoterico/Trash 2027: Cielo stellato e nebulosa */
             background-image: 
                 linear-gradient(rgba(18, 6, 36, 0.85), rgba(18, 6, 36, 0.95)),
                 url('https://images.unsplash.com/photo-1534447677768-be436bb09401?auto=format&fit=crop&w=1200&q=80');
@@ -34,7 +33,6 @@
             margin: 0 auto;
         }
 
-        /* Header Scoppiettante BEN CENTRATO E REATTIVO */
         header {
             display: flex;
             flex-direction: column;
@@ -78,7 +76,6 @@
             width: 100%;
         }
 
-        /* Sezioni stile Oracolo */
         .card {
             background: rgba(24, 10, 44, 0.88);
             border: 3px solid var(--mystic-purple);
@@ -87,6 +84,11 @@
             margin-bottom: 25px;
             box-shadow: 5px 5px 0px var(--primary);
             backdrop-filter: blur(5px);
+        }
+
+        .card-winner {
+            border-color: var(--gold);
+            box-shadow: 5px 5px 0px var(--gold);
         }
 
         h2 {
@@ -101,7 +103,11 @@
             gap: 10px;
         }
 
-        /* Leaderboard compatta */
+        .card-winner h2 {
+            color: var(--gold);
+            border-bottom-color: var(--gold);
+        }
+
         .leaderboard-rank {
             display: flex;
             align-items: center;
@@ -136,7 +142,6 @@
             white-space: nowrap;
         }
 
-        /* Form e Input */
         select, input, button {
             font-family: 'Space Grotesk', sans-serif;
             padding: 12px;
@@ -173,6 +178,17 @@
             transform: translateY(-2px);
         }
 
+        .btn-gold {
+            background: var(--gold);
+            color: #000;
+            box-shadow: 3px 3px 0 var(--primary);
+        }
+
+        .btn-gold:hover {
+            background: #fff;
+            color: #000;
+        }
+
         .btn-delete {
             background: #ff3333;
             box-shadow: 2px 2px 0 #000;
@@ -192,7 +208,6 @@
             margin-right: 2px;
         }
 
-        /* Liste e Log */
         ul {
             list-style: none;
             padding: 0;
@@ -223,7 +238,12 @@
             gap: 10px;
         }
 
-        /* Badge compatti */
+        .grid-4 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 10px;
+        }
+
         .badge {
             background: gold;
             color: black;
@@ -263,15 +283,49 @@
         <!-- 1. CLASSIFICA LIVE -->
         <div class="card">
             <h2>👑 Classifica 2027</h2>
-            <div id="leaderboard">
-                <!-- Generata via JS -->
-            </div>
+            <div id="leaderboard"></div>
         </div>
 
-        <!-- 2. SCOMMESSE SUL 2027 -->
+        <!-- 2. PREVISIONE SULLA VINCITRICE -->
+        <div class="card card-winner">
+            <h2>🏆 Chi vincerà il FantaBarozzi 2027?</h2>
+            <p style="font-size: 0.85rem; color: #ddd;">Punta su chi alzerà la coppa a fine 2027 e assegna i punti bonus in palio!</p>
+            <div class="grid-4">
+                <div>
+                    <label>Chi pronostica?</label>
+                    <select id="winner-bettor" style="width: 100%;">
+                        <option value="Luci">Luci</option>
+                        <option value="Marci">Marci</option>
+                        <option value="Marghe">Marghe</option>
+                        <option value="Sara">Sara</option>
+                    </select>
+                </div>
+                <div>
+                    <label>Chi vincerà?</label>
+                    <select id="winner-target" style="width: 100%;">
+                        <option value="Luci">Luci</option>
+                        <option value="Marci">Marci</option>
+                        <option value="Marghe">Marghe</option>
+                        <option value="Sara">Sara</option>
+                    </select>
+                </div>
+                <div>
+                    <label>Punti Bonus</label>
+                    <input type="number" id="winner-points" value="30" style="width: 100%;">
+                </div>
+                <div>
+                    <label>&nbsp;</label>
+                    <button class="btn-gold" onclick="addWinnerBet()" style="width: 100%; margin-top: 5px;">Punta 🏆</button>
+                </div>
+            </div>
+            <h3>Pronostici Vincitrice</h3>
+            <ul id="winner-bets-list"></ul>
+        </div>
+
+        <!-- 3. SCOMMESSE SUL 2027 (SENZA LIMITE) -->
         <div class="card">
             <h2>🎱 Scommesse sul 2027 <span class="trash-icon">🦄</span></h2>
-            <p style="font-size: 0.85rem; color: #ccc;">Cosa succederà nel 2027? Max 3 scommesse a testa. 1 punto assegnato = 1 punto reale!</p>
+            <p style="font-size: 0.85rem; color: #ccc;">Scommesse illimitate su cosa succederà nel 2027. 1 punto assegnato = 1 punto reale!</p>
             <div class="grid-3">
                 <div>
                     <label>Chi scommette?</label>
@@ -295,7 +349,7 @@
             <ul id="predictions-list"></ul>
         </div>
 
-        <!-- 3. EVENTI E BONUS/MALUS LIVE -->
+        <!-- 4. EVENTI E BONUS/MALUS LIVE -->
         <div class="card">
             <h2>⚡ Eventi & Disastri 2027</h2>
             <div class="grid-3">
@@ -320,7 +374,7 @@
             <button onclick="addEvent()" style="width: 100%; margin-top: 15px;">Registra Evento 🔥</button>
         </div>
 
-        <!-- 4. LOG CRONOLOGICO -->
+        <!-- 5. LOG CRONOLOGICO -->
         <div class="card">
             <h2>📜 Annali del Barozzi 2027</h2>
             <ul id="events-log"></ul>
@@ -340,37 +394,43 @@
             measurementId: "G-5C0HLJX16J"
         };
 
-        // Inizializzazione
         firebase.initializeApp(firebaseConfig);
         const db = firebase.database();
 
-        // Stato Locale con le 4 protagoniste
         let players = { Luci: 0, Marci: 0, Marghe: 0, Sara: 0 };
 
-        // --- CARICAMENTO E AGGIORNAMENTO LIVE (Su nodo dedicato fantabarozzi_2027) ---
+        // --- CARICAMENTO E AGGIORNAMENTO LIVE ---
         db.ref('fantabarozzi_2027').on('value', (snapshot) => {
             const data = snapshot.val() || {};
+            const winnerBets = data.winnerBets || {};
             const predictions = data.predictions || {};
             const events = data.events || {};
 
-            // Reset punteggi
             players = { Luci: 0, Marci: 0, Marghe: 0, Sara: 0 };
 
-            // 1. Calcola i punti dagli eventi reali SOLO SE compiuti
+            // 1. Punti da eventi reali compiuti
             Object.values(events).forEach(evt => {
                 if (evt.status === 'success' && players[evt.user] !== undefined) {
                     players[evt.user] += parseInt(evt.points || 0);
                 }
             });
 
-            // 2. Calcola le scommesse 2027 SOLO SE avverate
+            // 2. Punti da scommesse 2027 avverate
             Object.values(predictions).forEach(pred => {
                 if (pred.status === 'success' && players[pred.user] !== undefined) {
                     players[pred.user] += parseInt(pred.points || 0);
                 }
             });
 
+            // 3. Punti da pronostico vincitrice indovinato
+            Object.values(winnerBets).forEach(wb => {
+                if (wb.status === 'success' && players[wb.bettor] !== undefined) {
+                    players[wb.bettor] += parseInt(wb.points || 0);
+                }
+            });
+
             renderLeaderboard();
+            renderWinnerBets(winnerBets);
             renderPredictions(predictions);
             renderEventsLog(events);
         });
@@ -378,7 +438,6 @@
         // --- RENDERING GRAFICO ---
         function renderLeaderboard() {
             const container = document.getElementById('leaderboard');
-            
             const sorted = Object.keys(players).map(name => ({
                 name: name,
                 score: players[name]
@@ -401,6 +460,40 @@
                     </div>
                 `;
             }).join('');
+        }
+
+        function renderWinnerBets(winnerBets) {
+            const list = document.getElementById('winner-bets-list');
+            list.innerHTML = '';
+
+            Object.keys(winnerBets).forEach(id => {
+                const wb = winnerBets[id];
+                const li = document.createElement('li');
+                
+                let statusButtons = '';
+                if (!wb.status) {
+                    statusButtons = `
+                        <div style="white-space: nowrap;">
+                            <button class="btn-action" onclick="resolveWinnerBet('${id}', 'success')" style="background:#ffd700;color:#000;">Indovinata ✅</button>
+                            <button class="btn-action" onclick="resolveWinnerBet('${id}', 'failed')" style="background:#ff007f;">Sbagliata ❌</button>
+                            <button class="btn-delete" onclick="deleteWinnerBet('${id}')">🗑️</button>
+                        </div>
+                    `;
+                } else {
+                    statusButtons = `
+                        <div style="white-space: nowrap;">
+                            <span>${wb.status === 'success' ? '🏆 Presa!' : '🔴 Persa'}</span>
+                            <button class="btn-delete" onclick="deleteWinnerBet('${id}')" style="margin-left:10px;">🗑️</button>
+                        </div>
+                    `;
+                }
+
+                li.innerHTML = `
+                    <span><strong>${wb.bettor}</strong> punta su 🏆 <strong>${wb.target}</strong> (+${wb.points} pt)</span>
+                    ${statusButtons}
+                `;
+                list.appendChild(li);
+            });
         }
 
         function renderPredictions(predictions) {
@@ -472,33 +565,48 @@
         }
 
         // --- AZIONI SCRITTURA DATABASE ---
+        function addWinnerBet() {
+            const bettor = document.getElementById('winner-bettor').value;
+            const target = document.getElementById('winner-target').value;
+            const points = document.getElementById('winner-points').value;
+
+            if (!points || isNaN(points)) return alert("Inserisci un punteggio valido!");
+
+            db.ref('fantabarozzi_2027/winnerBets').push({
+                bettor: bettor,
+                target: target,
+                points: parseInt(points),
+                status: ""
+            });
+        }
+
+        function resolveWinnerBet(id, status) {
+            db.ref(`fantabarozzi_2027/winnerBets/${id}`).update({ status: status });
+        }
+
+        function deleteWinnerBet(id) {
+            if(confirm("Eliminare questo pronostico sulla vincitrice?")) {
+                db.ref(`fantabarozzi_2027/winnerBets/${id}`).remove();
+            }
+        }
+
         function addPrediction() {
             const user = document.getElementById('prediction-user').value;
             const text = document.getElementById('prediction-text').value.trim();
             
             if(!text) return alert("Scrivi cosa succederà nel 2027!");
 
-            db.ref('fantabarozzi_2027/predictions').once('value', (snap) => {
-                const all = snap.val() || {};
-                const userCount = Object.values(all).filter(p => p.user === user).length;
+            const points = prompt("Quanti punti vale questa scommessa se si avvera nel 2027?", "15");
+            if(!points || isNaN(points)) return;
 
-                if(userCount >= 3) {
-                    alert(`Alt! ${user} ha già fatto le sue 3 scommesse sul 2027!`);
-                    return;
-                }
-
-                const points = prompt("Quanti punti vale questa scommessa se si avvera nel 2027?", "15");
-                if(!points || isNaN(points)) return;
-
-                db.ref('fantabarozzi_2027/predictions').push({
-                    user: user,
-                    text: text,
-                    points: parseInt(points),
-                    status: ""
-                });
-
-                document.getElementById('prediction-text').value = "";
+            db.ref('fantabarozzi_2027/predictions').push({
+                user: user,
+                text: text,
+                points: parseInt(points),
+                status: ""
             });
+
+            document.getElementById('prediction-text').value = "";
         }
 
         function resolvePrediction(id, status) {
